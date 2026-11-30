@@ -75,13 +75,14 @@ export const cards: Card[] = [
     // video: "https://www.youtube.com/watch?v=COLE_O_ID_AQUI",
     note: "O sistema exige login, então a demonstração é em vídeo (em breve).",
   },
-  {
-    kind: "project", caption: "Clínica psiquiátrica", title: "Clínica psiquiátrica",
-    lines: ["Landing page · sistema em Node"], chips: ["Node.js", "Landing page"],
-    cover: "/logos/clinicapsquiatrica.png",
-    description: "Landing page simples de uma clínica psiquiátrica, com sistema desenvolvido em Node.",
-    stack: ["Node.js"],
-    link: { label: "Ver no GitHub", href: "https://github.com/joaonetttto/clinica-medica" },
+    {
+    kind: "project", caption: "Observatório Jurídico", title: "Observatório Jurídico",
+    lines: ["Análise de decisões judiciais sobre LGPD"], chips: ["Python", "PostgreSQL", "Next.js"],
+    cover: "/logos/observatorio.jpeg",
+    description:
+      "Observatório Jurídico é um pipeline de dados que coleta, organiza e analisa decisões judiciais brasileiras sobre proteção de dados pessoais (LGPD), usando a API do DataJud (CNJ) e o Portal de Dados Abertos do STJ. Ele processa mais de 200 mil acórdãos do STJ, classifica as decisões por tema e entrega tudo em um dashboard com gráficos e busca por texto nas ementas. O banco roda em Docker, a API é em FastAPI e os testes rodam automaticamente no GitHub Actions.",
+    stack: ["Python", "PostgreSQL", "Docker", "FastAPI", "Next.js", "Tailwind CSS", "Recharts"],
+    link: { label: "Ver o dashboard", href: "https://observatorio-juridico.vercel.app/" },
   },
   {
     kind: "social", caption: "conteúdo", title: "Conteúdo",
