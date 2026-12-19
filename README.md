@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+João Renato — Portfólio
 
-## Getting Started
+Portfólio interativo em 3D, onde o scroll conduz a câmera por uma história: o meu nome se forma em partículas, um túnel leva até uma espiral de cards com quem eu sou, minha formação, as tecnologias que uso, meus principais projetos e como falar comigo.
 
-First, run the development server:
+🔗 Site no ar: joaorenatodev.vercel.app
 
-```bash
+<!-- Quando tiver um print ou GIF do site, salve em public/preview.png e tire as marcas de comentário da linha abaixo: ![Prévia do portfólio](public/preview.png) -->
+
+Dica: no celular, deite o aparelho. Os cards aparecem melhor na horizontal.
+
+O que tem no site
+Abertura: o nome se forma com milhares de partículas conforme a página rola.
+Túnel: molduras que acendem em laranja enquanto a câmera passa, com as tecnologias que uso.
+Espiral de cards: sobre mim, formação, o que eu uso (cubos 3D girando), meus 3 principais projetos, conteúdo e contato.
+Painel de detalhes: ao clicar em um projeto, abre a descrição completa, as tecnologias e o link (site, GitHub ou vídeo).
+Conteúdo em HTML: os textos principais também existem em HTML normal, para buscadores e leitores de tela.
+Tecnologias
+Next.js e React
+TypeScript
+Three.js com React Three Fiber
+Tailwind CSS
+Lenis para o scroll suave
+Hospedagem na Vercel
+Como rodar
+
+Precisa do Node.js (versão 20 ou mais nova).
+
+bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra http://localhost:3000. Para testar a versão de produção:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+bash
+npm run build
+npm start
+Como o projeto está organizado
+src/
+  app/              página, layout e estilos globais
+  components/
+    canvas/         cena 3D: nome em partículas, túnel, espiral de cards e câmera
+    ui/             legenda, barra de progresso e painel de detalhes
+  data/
+    portfolio.ts    todos os textos e cards do site
+    socials.ts      e-mail e redes sociais
+  lib/
+    timeline.ts     roteiro da câmera (o que acontece em cada ponto do scroll)
+    cardTexture.ts  desenho dos cards
+public/
+  logos/            imagens usadas nos cards (capas, ícones, foto)
+Como atualizar o conteúdo
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Quase tudo se edita sem mexer na cena 3D:
 
-## Learn More
+Textos, projetos, formação: src/data/portfolio.ts
+E-mail e redes sociais: src/data/socials.ts
+Imagens: coloque os arquivos em public/logos/ e ajuste o caminho no arquivo de dados.
+Ritmo da animação: src/lib/timeline.ts e a altura da página em src/app/page.tsx.
 
-To learn more about Next.js, take a look at the following resources:
+Cada git push na branch main publica a nova versão automaticamente na Vercel.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Contato
+E-mail: joaorenatoneto.dev@gmail.com
+LinkedIn: João Renato Neto
+Instagram: @neto_odev
+TikTok: @netoodev
+GitHub: @joaonetttto
